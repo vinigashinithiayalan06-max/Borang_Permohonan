@@ -8,7 +8,6 @@
 
     <title>Borang Permohonan</title>
 
-    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
@@ -16,7 +15,6 @@
 
 <div class="container mt-4">
 
-    <!-- Three buttons at the top right -->
     <div class="d-flex justify-content-end gap-2 mb-4">
 
         <form method="POST" action="index.php">
@@ -42,13 +40,10 @@
 
     </div>
 
-    <!-- Form title -->
     <h2 class="text-center mb-4">BORANG PERMOHONAN</h2>
 
-    <!-- Application form -->
     <form action="proses.php" method="POST">
 
-        <!-- Full name -->
         <div class="mb-3">
 
             <label class="form-label">
@@ -67,7 +62,6 @@
 
         </div>
 
-        <!-- IC number -->
         <div class="mb-3">
 
             <label class="form-label">
@@ -86,7 +80,6 @@
 
         </div>
 
-        <!-- Email -->
         <div class="mb-3">
 
             <label class="form-label">
@@ -105,7 +98,6 @@
 
         </div>
 
-        <!-- Submit button -->
         <button type="submit" class="btn btn-primary">
             Submit
         </button>
